@@ -1,5 +1,5 @@
 ## List of Snap Camera Assets
-List of all available assets for download (currently 5097 in total).  
+List of all available assets for download (currently 5101 in total).  
 See the last section for instructions on [how to download the assets](#download-assets)
 
 ```text
@@ -3440,6 +3440,10 @@ LORG-53359_winter_blonde_snap_plus_remix_2026
 LORG-53694_short_hazel_hair_snap_plus_remix_2026
 LORG-5380_dolmatian_ears_snapflixears
 LORG-5380_ears_only
+LORG-56028_Hair_01
+LORG-56028_Hair_02
+LORG-56028_Hair_03
+LORG-56028_Hair_04
 LORG-56729_christmas_elf_upper_body_ml_snap_plus_pr_holiday_2026
 LORG-6104_Beauty_SF_V1
 LORG-6104_Beauty_SF_V2
@@ -5102,7 +5106,7 @@ violet_lips_25392
 wwe_crown_jewels
 ```
 
-_Last updated on 2026-12-18_
+_Last updated on 2026-12-25_
 
 ## Download Assets
 You can download all assets listed above by becoming a **[GitHub Sponsor for $1 a month ❤️](https://github.com/sponsors/ptrumpis/sponsorships?pay_prorated=false&sponsor=ptrumpis&tier_id=273583)**  
